@@ -7,11 +7,16 @@
     <groupId>ir.bpmellat</groupId>
     <artifactId>multi-module-sample</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <modules>
+        <module>child-1</module>
+        <module>child-2</module>
+    </modules>
 
     <properties>
         <maven.compiler.source>24</maven.compiler.source>
         <maven.compiler.target>24</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
-    
+
 </project>
